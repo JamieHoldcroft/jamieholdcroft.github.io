@@ -2,15 +2,15 @@
 # Each entry: a date, some text, and an optional link (+ optional link_text).
 
 - date: 2026-11-16
-  text: "Started a research internship at CSIRO, developing a platform for mapping verifiable global technology trends using neuro-symbolic reasoning over knowledge graphs."
+  text: "Started as a full-time AI Research Intern at CSIRO, Australia's national science agency, selected as one of 15 undergraduates nationally to join its technology division."
 
 - date: 2026-11-06
-  text: "My first-author paper was published in CIKM 2026."
+  text: "My first-author paper was published at CIKM 2026."
   link: "https://dl.acm.org/doi/10.1145/3799682.3839939"
   link_text: "Read the paper"
 
 - date: 2026-10-23
-  text: "My first-author paper was published in EMNLP 2026 and I presented it at EMNLP in Budapest."
+  text: "My first-author paper was published at EMNLP 2026 and I presented it at EMNLP in Budapest."
   link: "https://aclanthology.org/2026.emnlp-main.517/"
   link_text: "Read the paper"
 
@@ -21,17 +21,17 @@
   text: "Our research has reached 50 citations on Google Scholar."
 
 - date: 2026-07-19
-  text: "Our paper was published in SIGIR 2026."
+  text: "Our paper was published at SIGIR 2026."
   link: "https://dl.acm.org/doi/10.1145/3805712.3808566"
   link_text: "Read the paper"
 
 - date: 2026-07-02
-  text: "Our paper was published in the ACL 2026 System Demonstrations Track."
+  text: "Our paper was published at ACL 2026 (System Demonstrations Track)."
   link: "https://aclanthology.org/2026.acl-demo.21/"
   link_text: "Read the paper"
 
 - date: 2026-04-06
-  text: "Started a visiting exchange semester at the Technical University of Munich (TUM)."
+  text: "Started a visiting exchange semester at the Technical University of Munich's School of Computation, Information and Technology."
 
 - date: 2026-01-05
   text: "Started as an undergraduate research intern at the University of Innsbruck, researching retrieval systems, re-ranking, and retrieval-augmented generation."
@@ -41,9 +41,6 @@
 
 - date: 2025-09-30
   text: "Represented UNSW at the UniSport Nationals Surfing Championships (Division 1) in the Gold Coast."
-
-- date: 2025-06-01
-  text: "Completed advanced postgraduate-level coursework in Machine Learning, Computer Vision and Algorithm Design at UNSW, achieving two High Distinctions and a Distinction."
 
 - date: 2025-02-03
   text: "Started working as a casual academic at UNSW Computer Science & Engineering, tutoring C programming classes."
